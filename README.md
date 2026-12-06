@@ -6,7 +6,7 @@ SysWatch is an open-source system monitoring tool designed to collect, process, 
 
 The project focuses on system-level programming, cross-platform development, modular architecture, and efficient resource monitoring.
 
-> **Project status:** Early development (M0 — Project Foundation)
+> **Project status:** Early development (M1 — Core Atchitecture)
 
 ---
 
@@ -51,13 +51,13 @@ SysWatch follows a modular architecture that separates application logic from op
 syswatch/
 ├── include/
 │   └── syswatch/
+│       └── memory.h
 ├── src/
 │   ├── core/
 │   ├── platform/
 │   │   ├── macos/
 │   │   └── linux/
-│   ├── cli/
-│   └── utils/
+│   └── main.c
 ├── tests/
 ├── docs/
 ├── CMakeLists.txt
@@ -116,7 +116,7 @@ SysWatch is being developed incrementally, with an emphasis on:
 ## Roadmap
 
 - [x] M0 — Project foundation
-- [ ] M1 — Core architecture and build system
+- [x] M1 — Core architecture and build system -- In Progress --
 - [ ] M2 — Memory monitoring
 - [ ] M3 — CPU monitoring
 - [ ] M4 — Process monitoring
